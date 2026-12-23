@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	button.n-button,
+	button.n-button:hover,
+	button.n-button:active {
+		background-color: var(--n-color);
+		background-image: none;
+	}
+
+	button.n-button:hover {
+		background-color: var(--n-color-hover);
+	}
+
+	button.n-button:active {
+		background-color: var(--n-color-pressed);
+	}
+}

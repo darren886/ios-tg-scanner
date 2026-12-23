@@ -1,0 +1,26 @@
+body {
+    height: 100vh;
+}
+
+/* 禁止長按彈出選單 */
+html,
+body,
+#app {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+/* 保留輸入框文字選取功能 */
+input,
+textarea {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+}
+img, a {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}

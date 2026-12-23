@@ -1,0 +1,16 @@
+:root:root {
+  /* --van-button-primary-background: red; */
+  --van-tabbar-height: 4rem;
+  /* --van-dialog-radius:0; */
+  /* --van-popup-padding:0; */
+  /* --van-stepper-input-font-size:2rem; */
+  --van-primary-color:orange;
+  /* --van-danger-color:orange; */
+  --van-default-color:green;
+  /* --van-text-color:pink; */
+  --van-button-round-radius:none;
+}
+
+.van-button{
+  border-radius: 0px;
+}

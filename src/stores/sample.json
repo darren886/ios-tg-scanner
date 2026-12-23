@@ -1,0 +1,43 @@
+{
+    "txtShopID": {
+        "label": "店代號",
+        "value": "",
+        "remark": ""
+    },
+    "txtAccessToken": {
+        "label": "令牌",
+        "value": "",
+        "remark": ""
+    },
+    "txtPOSID": {
+        "label": "POS ID(1碼數字)",
+        "value": "2",
+        "remark": ""
+    },
+    "color1": {
+        "label": "按鈕顏色",
+        "value": "#050251",
+        "remark": ""
+    },
+    "chkOCARD": {
+        "label": "啟用OCARD",
+        "value": false,
+        "remark": ""
+    },
+    "txtPassword": {
+        "label": "變更密碼",
+        "value": "1111",
+        "remark": ""
+    },
+    "txtTGServHost": {
+        "label": "TGSERV HOST",
+        "value": "http://192.168.1.101",
+        "remark": ""
+    },
+    "txtTGServApiKey": {
+        "label": "TGSERV API KEY",
+        "value": "",
+        "remark": ""
+    }
+    
+}
