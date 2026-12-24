@@ -66,6 +66,8 @@
 		<true />
 		<key>NSCameraUsageDescription</key>
 		<string>需要使用相機掃描QRCode</string>
+		<key>NSPhotoLibraryUsageDescription</key>
+		<string>此 App 需要存取相簿，以便選取圖片進行 QR Code 掃描。</string>
 		<key>NSLocalNetworkUsageDescription</key>
 		<string>此 App 需要連接店內區域網路 POS 伺服器</string>
 		<key>NSAppTransportSecurity</key>
