@@ -11,7 +11,6 @@ let stream = null;
 let frameId = null;
 let unmounted = false;
 let lastScanTime = 0;
-
 const emit = defineEmits(["scanned", "error"]);
 
 
@@ -72,7 +71,9 @@ const startScan = async () => {
 					if (code && code.data.trim() !== "") {
 						result.value = code.data;
 
+						stopCamera();
 						emit("scanned", code.data);
+						return;
 						// setTimeout(() => {
 						//   router.push({ name: 'PAGE1' })
 						// }, 2000);
