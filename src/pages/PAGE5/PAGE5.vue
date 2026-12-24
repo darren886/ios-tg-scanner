@@ -61,7 +61,7 @@ const redeem = async (orderno) => {
 
     <div class="cards-row">
       <!-- <pre>{{ scanner }}</pre> -->
-      <n-button @click="redeem('fe5c178b-239b-492c-9f77-c2253ba22f6f')">test</n-button>
+      <!-- <n-button @click="redeem('fe5c178b-239b-492c-9f77-c2253ba22f6f')">test</n-button> -->
       <n-card class="card-item" :bordered="false">
         <img :src="scanImg" alt="scan" />
       </n-card>
