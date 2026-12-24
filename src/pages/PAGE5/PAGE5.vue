@@ -27,7 +27,7 @@ const handleScanError = (message) => {
 const handleScanned = async (code) => {
   console.log("掃描結果:", code);
   scannedCode.value = code;
-  await redeem("001", code)
+  await redeem(code)
   // await finishOrder(code);
 };
 
