@@ -1,12 +1,13 @@
 cd /d "%~dp0"
 if errorlevel 1 exit /b 1
 
-if exist "ios\App\App.xcodeproj\project.pbxproj" goto configure
+@REM if exist "ios\App\App.xcodeproj\project.pbxproj" goto configure
 
-call npx cap init
-if errorlevel 1 exit /b 1
+@REM call npx cap init
+@REM if errorlevel 1 exit /b 1
 
 call npx cap add ios --packagemanager CocoaPods
+@REM call npx cap add ios
 if errorlevel 1 exit /b 1
 
 :configure
